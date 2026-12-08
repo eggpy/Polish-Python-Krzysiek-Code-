@@ -1,4 +1,6 @@
 # POLECENIA:
+## zaimportuj
+### dzięki temu mozesz zaimportować bibliotekę
 ## wydrukować()
 ### drukuje wartość w konsoli
 ## wejście()

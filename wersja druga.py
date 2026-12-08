@@ -16,6 +16,8 @@ for i in range(len(linie)):
         e += linia.replace("wydrukować", "print") + "\n" 
     if "wejście" in linia:
         e += linia.replace("wejście", "input") + "\n"
+    if "zaimportuj" in linia:
+        e += linia.replace("zaimportuj", "import") + "\n"
     if "w_przeciwnym_razie_jeśli" in linia:
         e += linia.replace("w_przeciwnym_razie_jeśli", "elif") + "\n"
     elif "w_przeciwnym_razie" in linia:
