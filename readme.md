@@ -1,21 +1,35 @@
-# POLECENIA:
-## zaimportuj
-### dzięki temu mozesz zaimportować bibliotekę
-## wydrukować()
-### drukuje wartość w konsoli
-## wejście()
-### czeka na wpisanie wartości przez użytkownika
+Polski pseudo język programowania kompilowany do pythona. Zamienia poszczególne polskie słowa na ich odpowiedniki.
 
-# INSTRUKCJE WARUNKOWE
-## jeśli
-### translatuje się na **if**
-## w_przeciwnym_razie
-### translatuje się na **else**
-## w_przeciwnym_razie_jeśli
-## translatuje się na **elif**
+## Instalacja
 
-# PĘTLE
-## do x w zakres(y)
-### wykonuje się *y* razy
-## dopóki Prawda
-### wykonuje sie w nieskończoność
+```cmd
+pip install .
+```
+
+## Używanie
+
+stwórz plik z rozszerzeniem .ppy np. `plik.ppy` i zapisz w nim kod programu używając poleceń z listy poniżej. Żeby wygenerować kod pythona użyj
+
+```cmd
+poe generuj plik.ppy
+```
+
+polecenie to wygeneruj plik `.py` który potem możesz uruchomić
+
+## Lista poleceń
+
+| Polski                     | Python                  |
+| -------------------------- | ----------------------- |
+| `wydrukować`               | `print`                 |
+| `wejście`                  | `input`                 |
+| `zaimportuj`               | `import`                |
+| `jeśli`                    | `if`                    |
+| `w_przeciwnym_razie_jeśli` | `elif`                  |
+| `w_przeciwnym_razie`       | `else`                  |
+| `dopóki`                   | `while`                 |
+| `do ... w ... zakres(...)` | `for ... in range(...)` |
+
+## Uwagi
+
+- Linie starting with `#` są ignorowane (komentarze).
+- Słowo `Prawda` w połączeniu z `dopóki` tłumaczone jest na `True`.
