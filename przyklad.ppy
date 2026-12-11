@@ -1,0 +1,16 @@
+wydrukować("Hello world")
+wydrukować("asdasd")
+imie = wejście("imie: ")
+
+jeśli imie == "krzysiek":
+    wydrukować("hello world")
+w_przeciwnym_razie_jeśli imie == "adam":
+    wydrukować("Witaj koleszko")
+w_przeciwnym_razie:
+    wydrukować("przeciwny raz.")
+
+do i w zakres(1,5):
+    wydrukować(i)
+
+dopóki Prawda:
+    wydrukować("jestem głupim programem")
