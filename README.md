@@ -9,9 +9,9 @@
 # INSTRUKCJE WARUNKOWE
 ## jeśli
 ### translatuje się na **if**
-## w_przeciwnym_razie
+## inaczej
 ### translatuje się na **else**
-## w_przeciwnym_razie_jeśli
+## inaczej_jeśli
 ## translatuje się na **elif**
 
 # PĘTLE
