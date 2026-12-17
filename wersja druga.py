@@ -18,10 +18,10 @@ for i in range(len(linie)):
         e += linia.replace("wejście", "input") + "\n"
     if "zaimportuj" in linia:
         e += linia.replace("zaimportuj", "import") + "\n"
-    if "w_przeciwnym_razie_jeśli" in linia:
-        e += linia.replace("w_przeciwnym_razie_jeśli", "elif") + "\n"
-    elif "w_przeciwnym_razie" in linia:
-        e += linia.replace("w_przeciwnym_razie", "else") + "\n"
+    if "inaczej_jeśli" in linia:
+        e += linia.replace("inaczej_jeśli", "elif") + "\n"
+    elif "inaczej" in linia:
+        e += linia.replace("inaczej", "else") + "\n"
     elif "jeśli" in linia:
         e += linia.replace("jeśli", "if") + "\n"
     if "dopóki" in linia:
