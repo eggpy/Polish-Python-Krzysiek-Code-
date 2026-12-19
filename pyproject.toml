@@ -1,0 +1,10 @@
+[project]
+name = "polish-python"
+dependencies = ["poethepoet>=0.32.0"]
+version = "1.0.0"
+
+[tool.poe.tasks]
+generuj = "python src/main.py {}"
+
+[project.optional-dependencies]
+dev = ["poethepoet"]
