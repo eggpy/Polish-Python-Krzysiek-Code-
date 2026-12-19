@@ -31,5 +31,5 @@ polecenie to wygeneruj plik `.py` który potem możesz uruchomić
 
 ## Uwagi
 
-- Linie starting with `#` są ignorowane (komentarze).
+- Linie startujące z `#` są ignorowane ponieważ sa komentarzami
 - Słowo `Prawda` w połączeniu z `dopóki` tłumaczone jest na `True`.
