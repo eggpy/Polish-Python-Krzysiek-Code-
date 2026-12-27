@@ -8,7 +8,8 @@ pip install .
 
 ## Używanie
 
-stwórz plik z rozszerzeniem .ppy np. `plik.ppy` i zapisz w nim kod programu używając poleceń z listy poniżej. Żeby wygenerować kod pythona użyj
+stwórz plik z rozszerzeniem .ppy np. `plik.ppy` i zapisz w nim kod programu używając poleceń z listy poniżej. Chyba że używasz nowej wersji w której ai translatuje kod. można wtedy pisać wszystkie komendy nawet te których nie ma na tej liście.
+Żeby wygenerować kod pythona użyj
 
 ```cmd
 python src/main.py plik.ppy
@@ -26,7 +27,7 @@ api_key=os.getenv("OPENROUTER_API_KEY", "sk-or-YOUR_OPENROUTER_API_KEY"),
 ```
 na taką która zawiera twój klucz api.
 
-polecenie to wygeneruj plik `.py` który potem możesz uruchomić
+polecenie to wygeneruje plik `.py` który potem możesz uruchomić
 
 ## Lista poleceń
 
