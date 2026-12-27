@@ -1,9 +1,10 @@
 Polski pseudo język programowania kompilowany do pythona. Zamienia poszczególne polskie słowa na ich odpowiedniki.
 
 ## Instalacja
+aby zainstalować biblioteki potrzebne w nowej wersji trzeciej polskiego Pythona w terminalu wpisz:
 
 ```cmd
-pip install .
+pip install openrouter
 ```
 
 ## Używanie
