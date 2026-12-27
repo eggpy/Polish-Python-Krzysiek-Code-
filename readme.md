@@ -11,8 +11,20 @@ pip install .
 stwórz plik z rozszerzeniem .ppy np. `plik.ppy` i zapisz w nim kod programu używając poleceń z listy poniżej. Żeby wygenerować kod pythona użyj
 
 ```cmd
-poe generuj plik.ppy
+python src/main.py plik.ppy
 ```
+
+albo używając nowej wersji która translatuje kod używając ai z openrouter
+
+```cmd
+python "src/wersja trzecia (ai).py" plik.ppy
+```
+
+nie zapomnij w pliku *werjsa trzecia (ai)* podmienić  tej linii
+```python
+api_key=os.getenv("OPENROUTER_API_KEY", "sk-or-YOUR_OPENROUTER_API_KEY"),
+```
+na taką która zawiera twój klucz api.
 
 polecenie to wygeneruj plik `.py` który potem możesz uruchomić
 
